@@ -1,0 +1,269 @@
+.daycare-section {
+  width: 100%;
+  background: #dcd5ec;
+  overflow: hidden;
+}
+
+.daycare-wave {
+  width: 100%;
+  min-height: 780px;
+
+  background: linear-gradient(
+    180deg,
+    #6f2894 0%,
+    #7d2db0 100%
+  );
+
+  border-top-left-radius: 220px;
+  border-bottom-right-radius: 220px;
+
+  position: relative;
+}
+
+.daycare-container {
+  max-width: 1500px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+
+  padding: 80px;
+}
+
+.daycare-content {
+  width: 52%;
+}
+
+.daycare-content h1 {
+  color: #ffd400;
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: "Baloo 2", cursive;
+}
+
+.daycare-content h3 {
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.schedule-box {
+  border: 2px solid #ffffff;
+  padding: 18px 25px;
+  max-width: 650px;
+  width: 100%;
+  margin-bottom: 35px;
+}
+
+.schedule-box p {
+  color: white;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.daycare-text {
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+.know-more-btn {
+  background: #ffd400;
+  color: #6f2894;
+
+  border: none;
+  padding: 15px 40px;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  width: 200px;
+  border-radius: 6px;
+
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.daycare-image {
+  width: 42%;
+  display: flex;
+  justify-content: center;
+}
+
+.daycare-image img {
+  width: 100%;
+  max-width: 620px;
+  height: 620px;
+
+  object-fit: cover;
+  border-radius: 50%;
+
+  border: 18px solid #ffd400;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================
+   Laptop
+========================== */
+
+@media (max-width: 1200px) {
+  .daycare-container {
+    padding: 60px;
+  }
+
+  .daycare-content h1 {
+    font-size: 42px;
+  }
+
+  .daycare-content h3 {
+    font-size: 26px;
+  }
+
+  .daycare-image img {
+    max-width: 500px;
+    height: 500px;
+  }
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width: 992px) {
+  .daycare-wave {
+    border-top-left-radius: 120px;
+    border-bottom-right-radius: 120px;
+  }
+
+  .daycare-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 50px 30px;
+  }
+
+  .daycare-content,
+  .daycare-image {
+    width: 100%;
+  }
+
+  .schedule-box {
+    margin: 0 auto 30px;
+  }
+
+  .daycare-content h1 {
+    font-size: 40px;
+  }
+
+  .daycare-content h3 {
+    font-size: 24px;
+  }
+
+  .daycare-text {
+    font-size: 17px;
+  }
+
+  .daycare-image img {
+    max-width: 420px;
+    height: 420px;
+  }
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .daycare-wave {
+    min-height: auto;
+    border-top-left-radius: 70px;
+    border-bottom-right-radius: 70px;
+  }
+
+  .daycare-container {
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .daycare-content h1 {
+    font-size: 32px;
+  }
+
+  .daycare-content h3 {
+    font-size: 20px;
+    line-height: 1.6;
+  }
+
+  .schedule-box {
+    padding: 15px;
+  }
+
+  .schedule-box p {
+    font-size: 13px;
+  }
+
+  .daycare-text {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .know-more-btn {
+    width: 180px;
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+
+  .daycare-image img {
+    max-width: 300px;
+    height: 300px;
+    border-width: 10px;
+  }
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width: 480px) {
+  .daycare-container {
+    padding: 35px 15px;
+  }
+
+  .daycare-content h1 {
+    font-size: 28px;
+  }
+
+  .daycare-content h3 {
+    font-size: 18px;
+  }
+
+  .schedule-box {
+    padding: 12px;
+  }
+
+  .schedule-box p {
+    font-size: 12px;
+  }
+
+  .daycare-text {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .know-more-btn {
+    width: 160px;
+    font-size: 15px;
+    padding: 10px 15px;
+  }
+
+  .daycare-image img {
+    max-width: 240px;
+    height: 240px;
+    border-width: 8px;
+  }
+}

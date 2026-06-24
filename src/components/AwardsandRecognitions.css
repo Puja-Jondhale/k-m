@@ -1,0 +1,264 @@
+.awards-section {
+  background: linear-gradient(
+    135deg,
+    #5e148f 0%,
+    #7c27b5 50%,
+    #5e148f 100%
+  );
+  padding: 70px 8%;
+  position: relative;
+  overflow: hidden;
+}
+
+.awards-container {
+  max-width: 1400px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.awards-content {
+  flex: 1;
+  color: #fff;
+}
+
+.awards-content h2 {
+  font-size: 65px;
+  line-height: 1.1;
+  color: #ffeb00;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.awards-line {
+  width: 180px;
+  height: 2px;
+  background: #d7c4ea;
+  margin-bottom: 30px;
+}
+
+.awards-content h4 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.year-tabs {
+  display: flex;
+  gap: 35px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.year-tabs span {
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.year-tabs .active {
+  color: #ffeb00;
+}
+
+.award-text p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
+
+.awards-image {
+  flex: 1;
+  text-align: center;
+}
+
+.awards-image img {
+  width: 100%;
+  max-width: 700px;
+  object-fit: contain;
+}
+
+.awards-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: -70px;
+  position: relative;
+  z-index: 10;
+}
+
+.award-card {
+  width: 120px;
+  height: 120px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.award-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ==========================
+   Laptop
+========================== */
+
+@media (max-width: 1200px) {
+  .awards-content h2 {
+    font-size: 52px;
+  }
+
+  .awards-content h4 {
+    font-size: 24px;
+  }
+
+  .award-text p {
+    font-size: 18px;
+  }
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width: 992px) {
+  .awards-section {
+    padding: 60px 5%;
+  }
+
+  .awards-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .awards-content h2 {
+    font-size: 42px;
+  }
+
+  .awards-content h4 {
+    font-size: 22px;
+  }
+
+  .award-text p {
+    font-size: 17px;
+  }
+
+  .year-tabs {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .awards-line {
+    margin: 0 auto 25px;
+  }
+
+  .awards-gallery {
+    margin-top: 30px;
+  }
+
+  .award-card {
+    width: 90px;
+    height: 90px;
+  }
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .awards-section {
+    padding: 50px 20px;
+  }
+
+  .awards-content h2 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .awards-line {
+    width: 120px;
+    margin: 0 auto 20px;
+  }
+
+  .awards-content h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .year-tabs {
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .year-tabs span {
+    font-size: 16px;
+  }
+
+  .award-text p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .awards-image img {
+    max-width: 100%;
+  }
+
+  .awards-gallery {
+    gap: 15px;
+    margin-top: 25px;
+  }
+
+  .award-card {
+    width: 80px;
+    height: 80px;
+    padding: 8px;
+  }
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width: 480px) {
+  .awards-section {
+    padding: 40px 15px;
+  }
+
+  .awards-content h2 {
+    font-size: 28px;
+  }
+
+  .awards-content h4 {
+    font-size: 16px;
+  }
+
+  .year-tabs {
+    gap: 10px;
+  }
+
+  .year-tabs span {
+    font-size: 14px;
+  }
+
+  .award-text p {
+    font-size: 14px;
+  }
+
+  .award-card {
+    width: 70px;
+    height: 70px;
+    padding: 6px;
+  }
+}

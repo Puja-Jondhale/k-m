@@ -1,0 +1,256 @@
+.why-section {
+  width: 100%;
+  background: #ddd5ef;
+  padding: 90px 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+.why-container {
+  max-width: 1450px;
+  margin: auto;
+  text-align: center;
+}
+
+.why-title {
+  font-size: 58px;
+  font-weight: 700;
+  color: #6f2894;
+  margin-bottom: 20px;
+  font-family: "Baloo 2", cursive;
+}
+
+.why-subtitle {
+  max-width: 1100px;
+  margin: auto;
+  font-size: 22px;
+  line-height: 1.8;
+  color: #222;
+  margin-bottom: 80px;
+  font-family: "Poppins", sans-serif;
+}
+
+.why-cards {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+/* Dotted Line */
+
+.why-cards::before {
+  content: "";
+  position: absolute;
+  top: 115px;
+  left: 140px;
+  right: 140px;
+  border-top: 3px dashed #a35bc8;
+  z-index: 0;
+}
+
+.why-card {
+  width: 300px;
+  position: relative;
+  z-index: 2;
+  margin: auto;
+}
+
+.image-wrapper {
+  width: 230px;
+  height: 230px;
+  margin: auto;
+  padding: 12px;
+
+  border: 3px dashed #d9b23b;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.why-card h3 {
+  margin-top: 25px;
+  color: #222;
+  font-size: 34px;
+  font-weight: 700;
+  font-family: "Baloo 2", cursive;
+}
+
+.why-card p {
+  margin-top: 12px;
+  color: #333;
+  font-size: 20px;
+  line-height: 1.8;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ==========================
+   Laptop
+========================== */
+
+@media (max-width: 1200px) {
+  .why-title {
+    font-size: 48px;
+  }
+
+  .why-subtitle {
+    font-size: 18px;
+  }
+
+  .why-card {
+    width: 260px;
+  }
+
+  .image-wrapper {
+    width: 200px;
+    height: 200px;
+  }
+
+  .why-card h3 {
+    font-size: 28px;
+  }
+
+  .why-card p {
+    font-size: 17px;
+  }
+
+  .why-cards::before {
+    display: none;
+  }
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width: 992px) {
+  .why-section {
+    padding: 70px 30px;
+  }
+
+  .why-title {
+    font-size: 40px;
+  }
+
+  .why-subtitle {
+    font-size: 17px;
+    margin-bottom: 50px;
+  }
+
+  .why-cards {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .why-card {
+    width: 280px;
+  }
+
+  .image-wrapper {
+    width: 190px;
+    height: 190px;
+  }
+
+  .why-card h3 {
+    font-size: 26px;
+  }
+
+  .why-card p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .why-cards::before {
+    display: none;
+  }
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .why-section {
+    padding: 50px 20px;
+  }
+
+  .why-title {
+    font-size: 32px;
+    line-height: 1.3;
+  }
+
+  .why-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+  }
+
+  .why-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+  }
+
+  .why-card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .image-wrapper {
+    width: 170px;
+    height: 170px;
+  }
+
+  .why-card h3 {
+    font-size: 24px;
+    margin-top: 20px;
+  }
+
+  .why-card p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .why-cards::before {
+    display: none;
+  }
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width: 480px) {
+  .why-section {
+    padding: 40px 15px;
+  }
+
+  .why-title {
+    font-size: 28px;
+  }
+
+  .why-subtitle {
+    font-size: 14px;
+  }
+
+  .image-wrapper {
+    width: 150px;
+    height: 150px;
+  }
+
+  .why-card h3 {
+    font-size: 22px;
+  }
+
+  .why-card p {
+    font-size: 14px;
+  }
+}

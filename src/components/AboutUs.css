@@ -1,0 +1,233 @@
+.about-us {
+  background: #ece7f4;
+  padding: 80px 8%;
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.about-image {
+  flex: 1;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 650px;
+  display: block;
+  margin: auto;
+}
+
+.about-content {
+  flex: 1;
+}
+
+.about-content h2 {
+  font-size: 58px;
+  color: #6d2c91;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.title-line {
+  width: 200px;
+  height: 2px;
+  background: #b48acb;
+  margin-bottom: 30px;
+}
+
+.about-content h4 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 25px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-content p {
+  font-size: 22px;
+  line-height: 1.9;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* Decorative Icons */
+
+.shape {
+  position: absolute;
+  font-size: 40px;
+  color: #8d4bb5;
+  opacity: 0.6;
+}
+
+.ruler {
+  left: 10%;
+  top: 18%;
+}
+
+.bag {
+  right: 8%;
+  top: 18%;
+}
+
+.apple {
+  right: 10%;
+  bottom: 15%;
+}
+
+/* ==========================
+   Laptop
+========================== */
+
+@media (max-width: 1200px) {
+  .about-content h2 {
+    font-size: 48px;
+  }
+
+  .about-content h4 {
+    font-size: 24px;
+  }
+
+  .about-content p {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+}
+
+/* ==========================
+   Tablet
+========================== */
+
+@media (max-width: 992px) {
+  .about-us {
+    padding: 70px 5%;
+  }
+
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .about-image img {
+    max-width: 500px;
+  }
+
+  .about-content h2 {
+    font-size: 42px;
+  }
+
+  .about-content h4 {
+    font-size: 22px;
+  }
+
+  .about-content p {
+    font-size: 18px;
+  }
+
+  .title-line {
+    margin: 0 auto 25px;
+  }
+
+  .shape {
+    font-size: 30px;
+  }
+}
+
+/* ==========================
+   Mobile
+========================== */
+
+@media (max-width: 768px) {
+  .about-us {
+    padding: 50px 20px;
+  }
+
+  .about-container {
+    gap: 30px;
+  }
+
+  .about-image img {
+    max-width: 100%;
+  }
+
+  .about-content h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+  }
+
+  .title-line {
+    width: 120px;
+    margin: 0 auto 20px;
+  }
+
+  .about-content h4 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+  }
+
+  .shape {
+    font-size: 24px;
+    opacity: 0.3;
+  }
+
+  .ruler {
+    left: 3%;
+    top: 10%;
+  }
+
+  .bag {
+    right: 3%;
+    top: 12%;
+  }
+
+  .apple {
+    right: 5%;
+    bottom: 8%;
+  }
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width: 480px) {
+  .about-us {
+    padding: 40px 15px;
+  }
+
+  .about-content h2 {
+    font-size: 28px;
+  }
+
+  .about-content h4 {
+    font-size: 18px;
+  }
+
+  .about-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .title-line {
+    width: 100px;
+  }
+
+  .shape {
+    display: none;
+  }
+}

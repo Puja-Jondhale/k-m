@@ -1,0 +1,176 @@
+.admission-section {
+  width: 100%;
+  background: #d9d1ea;
+  padding: 80px 20px 120px;
+  box-sizing: border-box;
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  color: #6f2894;
+  font-size: 16px;
+  font-weight: 500;
+
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Stats Container */
+
+.stats-container {
+  max-width: 1200px;
+  width: 100%;
+
+  margin: 80px auto 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Stat Card */
+
+.stat-card {
+  width: 230px;
+  height: 215px;
+
+  background: radial-gradient(
+    circle at 30% 20%,
+    #c86aff,
+    #7c29b0
+  );
+
+  border-radius: 48% 52% 58% 42% /
+                 42% 45% 55% 58%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h2 {
+  color: #ffffff;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.stat-card p {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ==========================
+   Tablet Responsive
+========================== */
+
+@media (max-width: 1024px) {
+  .admission-section {
+    padding: 70px 20px 100px;
+  }
+
+  .stats-container {
+    gap: 25px;
+  }
+
+  .stat-card {
+    width: 210px;
+    height: 200px;
+  }
+
+  .stat-card h2 {
+    font-size: 48px;
+  }
+
+  .stat-card p {
+    font-size: 16px;
+  }
+}
+
+/* ==========================
+   Mobile Responsive
+========================== */
+
+@media (max-width: 768px) {
+  .admission-section {
+    padding: 50px 15px 80px;
+  }
+
+  .breadcrumb {
+    justify-content: center;
+    font-size: 14px;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .stats-container {
+    margin-top: 50px;
+    gap: 20px;
+  }
+
+  .stat-card {
+    width: 170px;
+    height: 170px;
+  }
+
+  .stat-card h2 {
+    font-size: 36px;
+    margin-bottom: 8px;
+  }
+
+  .stat-card p {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+}
+
+/* ==========================
+   Small Mobile
+========================== */
+
+@media (max-width: 480px) {
+  .admission-section {
+    padding: 40px 10px 60px;
+  }
+
+  .breadcrumb {
+    font-size: 13px;
+  }
+
+  .stats-container {
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 40px;
+  }
+
+  .stat-card {
+    width: 180px;
+    height: 180px;
+  }
+
+  .stat-card h2 {
+    font-size: 34px;
+  }
+
+  .stat-card p {
+    font-size: 14px;
+  }
+}
