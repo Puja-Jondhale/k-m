@@ -1,7 +1,7 @@
 import { useState } from "react";
-import "./AwardsAndRecognitions.css";
+import "./AwardsSection.css";
 
-const AwardsAndRecognitions = () => {
+const AwardsSection = () => {
   const [activeYear, setActiveYear] = useState("2025");
 
   const awardsData = {
@@ -85,4 +85,4 @@ const AwardsAndRecognitions = () => {
   );
 };
 
-export default AwardsAndRecognitions;
+export default AwardsSection;

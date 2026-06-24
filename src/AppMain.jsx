@@ -3,7 +3,7 @@ import Hero from "./components/Hero";
 import Admission from "./components/Admission";
 import AboutUs from "./components/AboutUs";
 import Advantage from "./components/Advantage";
-import AwardsAndRecognitions from "./components/AwardsAndRecognitions";
+import AwardsSection from "./components/AwardsSection.jsx";
 import Gallery from "./components/Gallery";
 import WhyChoose from "./components/WhyChoose";
 import Programmes from "./components/Programmes";
@@ -21,7 +21,7 @@ function AppMain() {
       <Admission />
       <AboutUs />
       <Advantage />
-      <AwardsAndRecognitions />
+      <AwardsSection />
       <Gallery />
       <WhyChoose />
       <Programmes />
