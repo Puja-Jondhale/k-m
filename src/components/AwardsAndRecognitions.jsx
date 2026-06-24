@@ -1,6 +1,5 @@
 import React from "react";
 import "./AwardsAndRecognitions.css";
-
 const AwardsAndRecognitions = () => {
   const awards = [
     "/aw1.png",
