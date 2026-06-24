@@ -1,16 +1,45 @@
-# React + Vite
+# Kidzee Preschool - Admission & Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Kidzee Preschool** admission and management portal. This application is designed to provide parents with easy access to information about India's most recognized preschool chain and streamline the admission process for the 2026-27 session.
 
-Currently, two official plugins are available:
+## 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Kidzee is India’s widely present pre-school chain, with over 20+ years of expertise in early childhood education. This application features:
+- **Interactive Admissions**: An easy-to-use enquiry form for prospective parents.
+- **Programmes Display**: Detailed information on PlayGroup, Nursery, and Kindergarten levels.
+- **Awards & Recognitions**: Showcasing Kidzee's legacy as a market leader.
+- **DayCare Services**: Information on secure and flexible daycare options.
+- **Modern UI**: A responsive, vibrant design built with React and Vite.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React 19, Vite
+- **Styling**: CSS (Vibrant, child-friendly theme)
+- **Icons**: Lucide React
+- **HTTP Client**: Axios
 
-## Expanding the ESLint configuration
+## 📦 Setup and Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Puja-Jondhale/kid-m-sys.git
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## 📄 License
+
+Copyright © Zee Learn Ltd. All rights reserved.
