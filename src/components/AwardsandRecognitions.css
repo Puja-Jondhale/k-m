@@ -1,11 +1,11 @@
 .awards-section {
   background: linear-gradient(
     135deg,
-    #5e148f 0%,
-    #7c27b5 50%,
-    #5e148f 100%
+    #4a0e72 0%,
+    #6a1b9a 50%,
+    #4a0e72 100%
   );
-  padding: 20px;
+  padding: 80px 20px;
   position: relative;
   overflow: hidden;
 }
@@ -13,7 +13,6 @@
 .awards-container {
   max-width: 1400px;
   margin: auto;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -23,6 +22,7 @@
 .awards-content {
   flex: 1;
   color: #fff;
+  z-index: 2;
 }
 
 .awards-content h2 {
@@ -31,53 +31,85 @@
   color: #ffeb00;
   font-weight: 800;
   margin-bottom: 15px;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
 }
 
 .awards-line {
   width: 180px;
-  height: 2px;
-  background: #d7c4ea;
+  height: 4px;
+  background: #ffeb00;
   margin-bottom: 30px;
+  border-radius: 2px;
 }
 
 .awards-content h4 {
   font-size: 28px;
   margin-bottom: 30px;
   font-weight: 600;
+  color: #e1bee7;
 }
 
 .year-tabs {
   display: flex;
-  gap: 35px;
-  margin-bottom: 25px;
+  gap: 25px;
+  margin-bottom: 35px;
   flex-wrap: wrap;
 }
 
 .year-tabs span {
-  font-size: 22px;
+  font-size: 20px;
   cursor: pointer;
   font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.year-tabs span:hover {
+  background: rgba(255, 255, 255, 0.2);
 }
 
 .year-tabs .active {
-  color: #ffeb00;
+  background: #ffeb00;
+  color: #4a0e72;
+  border-color: #ffeb00;
+  box-shadow: 0 5px 15px rgba(255, 235, 0, 0.4);
 }
 
 .award-text p {
   font-size: 20px;
   line-height: 1.8;
-  margin-bottom: 12px;
+  margin-bottom: 15px;
+  padding-left: 20px;
+  border-left: 3px solid #ffeb00;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 15px 20px;
+  border-radius: 0 12px 12px 0;
 }
 
 .awards-image {
   flex: 1;
   text-align: center;
+  position: relative;
 }
 
 .awards-image img {
   width: 100%;
-  max-width: 700px;
+  max-width: 600px;
   object-fit: contain;
+  filter: drop-shadow(0 20px 40px rgba(0,0,0,0.5));
+}
+
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
 }
 
 .awards-gallery {
@@ -85,27 +117,56 @@
   justify-content: center;
   gap: 25px;
   flex-wrap: wrap;
-  margin-top: -70px;
+  margin-top: 50px;
   position: relative;
   z-index: 10;
 }
 
 .award-card {
-  width: 120px;
-  height: 120px;
-  background: #fff;
-  padding: 10px;
-  border-radius: 12px;
-
+  width: 130px;
+  height: 130px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.award-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  background: rgba(255, 255, 255, 0.25);
 }
 
 .award-card img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+  filter: brightness(1.1);
+}
+
+/* Animations */
+.animate-fade-in { animation: fadeIn 1s ease-out; }
+.animate-slide-up { animation: slideUp 0.6s ease-out; }
+.anim-expand { animation: expand 1s ease-out; }
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes expand {
+  from { width: 0; }
+  to { width: 180px; }
 }
 
 /* ==========================
