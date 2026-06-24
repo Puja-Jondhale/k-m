@@ -15,22 +15,22 @@ import './App.css'
 
 function App() {
 
-  return (
-    <>
-      <Header/>
-      <Hero/>
-      <Admission/>
-      <AboutUs/>
-      <Advantage/>
-      <AwardsAndRecognitions/>
-      <Gallery/>
-      <WhyChoose/>
-      <Programmes/>
-      <DayCare/>
-      <FAQs/>
-      <Footer/>
-    </>
-  )
+    return (
+        <>
+            <Header />
+            <Hero />
+            <Admission />
+            <AboutUs />
+            <Advantage />
+            <AwardsAndRecognitions />
+            <Gallery />
+            <WhyChoose />
+            <Programmes />
+            <DayCare />
+            <FAQs />
+            <Footer />
+        </>
+    )
 }
 
 export default App
