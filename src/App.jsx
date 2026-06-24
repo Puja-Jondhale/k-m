@@ -4,7 +4,7 @@ import Hero from './components/Hero'
 import Admission from './components/Admission'
 import AboutUs from './components/AboutUs'
 import Advantage from './components/Advantage'
-import Awards from './components/Awards'
+import AwardsAndRecognitions from "./components/AwardsAndRecognitions";
 import Gallery from './components/Gallery'
 import WhyChoose from './components/WhyChoose'
 import Programmes from './components/Programmes'
@@ -22,7 +22,7 @@ function App() {
             <Admission />
             <AboutUs />
             <Advantage />
-            <Awards />
+            <AwardsAndRecognitions />
             <Gallery />
             <WhyChoose />
             <Programmes />
