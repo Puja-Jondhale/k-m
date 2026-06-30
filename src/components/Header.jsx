@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./Header.css";
 
 const Header = () => {
@@ -18,86 +19,214 @@ const Header = () => {
         </button>
 
         <div className="mobile-logo">
-          <img src="/kidzee_logo (1).svg" alt="Kidzee" />
+          <Link to="/">
+            <img src="/kidzee_logo (1).svg" alt="Kidzee" />
+          </Link>
         </div>
 
       </div>
 
       {/* Desktop Header */}
+
       <div className="header-container">
 
         <div className="logo-section">
-          <img src="/kidzee_logo (1).svg" alt="Kidzee" />
+          <Link to="/">
+            <img src="/kidzee_logo (1).svg" alt="Kidzee" />
+          </Link>
         </div>
 
         <div className="menu-box">
+
           <nav className="navbar">
+
             <ul>
-              <li className="nav-item">Home</li>
 
-              <li className="nav-item dropdown-parent">
-                About Us <span className="dropdown-icon">▼</span>
-
-                <ul className="dropdown-menu">
-                  <li>Legacy</li>
-                  <li>Kidzee Advantage</li>
-                  <li>Vision & Mission</li>
-                  <li>Awards and Recognition</li>
-                </ul>
+              <li className="nav-item">
+                <Link to="/">Home</Link>
               </li>
 
               <li className="nav-item dropdown-parent">
-                Programmes <span className="dropdown-icon">▼</span>
+
+                <span>
+                  About Us
+                </span>
+
+                <span className="dropdown-icon">
+                  ▼
+                </span>
 
                 <ul className="dropdown-menu">
+
+                  <li>
+                    <Link to="/legacy">
+                      Legacy
+                    </Link>
+                  </li>
+
+                  <li>
+                    Kidzee Advantage
+                  </li>
+
+                  <li>
+                    Vision & Mission
+                  </li>
+
+                  <li>
+                    Awards and Recognition
+                  </li>
+
+                </ul>
+
+              </li>
+
+              <li className="nav-item dropdown-parent">
+
+                <span>
+                  Programmes
+                </span>
+
+                <span className="dropdown-icon">
+                  ▼
+                </span>
+
+                <ul className="dropdown-menu">
+
                   <li>Playgroup</li>
+
                   <li>Nursery</li>
+
                   <li>Kindergarten</li>
+
                   <li>Teacher Training Programme</li>
+
                   <li>Daycare</li>
+
                 </ul>
+
               </li>
 
-              <li className="nav-item">Péntemind</li>
-              <li className="nav-item">Admissions</li>
-              <li className="nav-item">Franchise Opportunity</li>
-              <li className="nav-item">Locate Us</li>
+              <li className="nav-item">
+                <Link to="/pentemind">
+                  Péntemind
+                </Link>
+              </li>
+
+              <li className="nav-item">
+                Admissions
+              </li>
+
+              <li className="nav-item">
+                Franchise Opportunity
+              </li>
+
+              <li className="nav-item">
+                Locate Us
+              </li>
+
             </ul>
+
           </nav>
+
         </div>
 
       </div>
 
       {/* Mobile Menu */}
+
       <div className={`mobile-menu ${menuOpen ? "show" : ""}`}>
+
         <ul>
-          <li>Home</li>
-          <li className="nav-item dropdown-parent">
-                About Us <span className="dropdown-icon">▼</span>
 
-                <ul className="dropdown-menu">
-                  <li>Legacy</li>
-                  <li>Kidzee Advantage</li>
-                  <li>Vision & Mission</li>
-                  <li>Awards and Recognition</li>
-                </ul>
-            </li>
-          <li className="nav-item dropdown-parent">
-                Programmes <span className="dropdown-icon">▼</span>
+          <li>
+            <Link
+              to="/"
+              onClick={() => setMenuOpen(false)}
+            >
+              Home
+            </Link>
+          </li>
 
-                <ul className="dropdown-menu">
-                  <li>Playgroup</li>
-                  <li>Nursery</li>
-                  <li>Kindergarten</li>
-                  <li>Teacher Training Programme</li>
-                  <li>Daycare</li>
-                </ul>
+          <li className="nav-item dropdown-parent">
+
+            <span>
+              About Us
+            </span>
+
+            <span className="dropdown-icon">
+              ▼
+            </span>
+
+            <ul className="dropdown-menu">
+
+              <li>
+                <Link
+                  to="/legacy"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Legacy
+                </Link>
               </li>
-          <li>Péntemind</li>
+
+              <li>
+                Kidzee Advantage
+              </li>
+
+              <li>
+                Vision & Mission
+              </li>
+
+              <li>
+                Awards and Recognition
+              </li>
+
+            </ul>
+
+          </li>
+
+          <li className="nav-item dropdown-parent">
+
+            <span>
+              Programmes
+            </span>
+
+            <span className="dropdown-icon">
+              ▼
+            </span>
+
+            <ul className="dropdown-menu">
+
+              <li>Playgroup</li>
+
+              <li>Nursery</li>
+
+              <li>Kindergarten</li>
+
+              <li>Teacher Training Programme</li>
+
+              <li>Daycare</li>
+
+            </ul>
+
+          </li>
+
+          <li>
+            <Link
+              to="/pentemind"
+              onClick={() => setMenuOpen(false)}
+            >
+              Péntemind
+            </Link>
+          </li>
+
           <li>Admissions</li>
+
           <li>Franchise Opportunity</li>
+
           <li>Locate Us</li>
+
         </ul>
+
       </div>
 
     </header>

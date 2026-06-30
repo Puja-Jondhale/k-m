@@ -47,7 +47,7 @@ const Hero = () => {
   {/* Center Image */}
 
   <div className="hero-image">
-    <img src="/kidzee-img.jpg" alt="Kidzee School" />
+    <img src="/kidzee3.jpg" alt="Kidzee School" />
   </div>
 
   {/* Right Form */}

@@ -1,0 +1,325 @@
+/*=========================
+      COMPLETE PAGE
+=========================*/
+
+.legacy-page{
+    width:100%;
+    background:#e8e0f5;
+    overflow:hidden;
+}
+
+
+/*=========================
+        HERO
+=========================*/
+
+.legacy-hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:760px;
+
+    overflow:hidden;
+
+    background:#e8e0f5;
+
+}
+
+
+/*=========================
+    YELLOW BACKGROUND
+=========================*/
+
+.legacy-yellow-bg{
+
+    position:absolute;
+
+    top:0;
+
+    right:0;
+
+    width:70%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:1;
+
+}
+
+
+/*=========================
+      RIGHT IMAGE
+=========================*/
+
+.legacy-kids{
+
+    position:absolute;
+
+    right:80px;
+
+    bottom:0;
+
+    width:600px;
+
+    max-width:48%;
+
+    z-index:3;
+
+}
+
+
+/*=========================
+      LEFT CONTENT
+=========================*/
+
+.legacy-content{
+
+    position:absolute;
+
+    left:15%;
+
+    top:42%;
+
+    transform:translateY(-50%);
+
+    z-index:5;
+
+}
+
+
+.legacy-content h1{
+
+    font-size:70px;
+
+    color: #1a7127;
+
+    font-weight:800;
+
+    margin-bottom:150px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+.breadcrumb{
+
+    display:flex;
+
+    gap:14px;
+
+    font-size:18px;
+
+    color: #1a7127;
+
+    font-weight:500;
+
+}
+
+
+.breadcrumb .active{
+
+    font-weight:700;
+
+}
+
+
+
+/*=========================
+      DECORATIVE SHAPE
+=========================*/
+
+.legacy-page::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-90px;
+
+    top:320px;
+
+    width:190px;
+
+    height:290px;
+
+    background:#7d20c3;
+
+    border-radius:90px;
+
+}
+
+
+
+/*=========================
+      TABLET
+=========================*/
+
+@media(max-width:1100px){
+
+.legacy-hero{
+
+    height:640px;
+
+}
+
+.legacy-content{
+
+    left:8%;
+
+}
+
+.legacy-content h1{
+
+    font-size:58px;
+
+    margin-bottom:120px;
+
+}
+
+.legacy-kids{
+
+    width:470px;
+
+    right:20px;
+
+}
+
+.legacy-yellow-bg{
+
+    width:78%;
+
+}
+
+}
+
+
+
+/*=========================
+      MOBILE
+=========================*/
+
+@media(max-width:768px){
+
+.legacy-hero{
+
+    height:auto;
+
+    padding:70px 20px 40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+.legacy-yellow-bg{
+
+    width:100%;
+
+    height:360px;
+
+    right:0;
+
+    top:0;
+
+}
+
+
+.legacy-content{
+
+    position:relative;
+
+    left:auto;
+
+    top:auto;
+
+    transform:none;
+
+    width:100%;
+
+    text-align:center;
+
+    order:1;
+
+    margin-top:30px;
+
+}
+
+
+.legacy-content h1{
+
+    font-size:44px;
+
+    margin-bottom:35px;
+
+}
+
+
+.breadcrumb{
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    font-size:16px;
+
+}
+
+
+.legacy-kids{
+
+    position:relative;
+
+    width:90%;
+
+    max-width:420px;
+
+    right:auto;
+
+    bottom:auto;
+
+    order:2;
+
+    margin-top:30px;
+
+}
+
+}
+
+
+
+/*=========================
+      SMALL MOBILE
+=========================*/
+
+@media(max-width:480px){
+
+.legacy-content h1{
+
+    font-size:34px;
+
+}
+
+.breadcrumb{
+
+    font-size:14px;
+
+}
+
+.legacy-yellow-bg{
+
+    height:250px;
+
+}
+
+}
