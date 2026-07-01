@@ -32,7 +32,7 @@
 
 .about-content h2 {
   font-size: 58px;
-  color: #1a7127;
+  color: olive ;
   font-weight: 800;
   margin-bottom: 10px;
 }
@@ -40,7 +40,7 @@
 .title-line {
   width: 200px;
   height: 2px;
-  background: #b48acb;
+  background: olive ;
   margin-bottom: 30px;
 }
 
@@ -64,7 +64,7 @@
 .shape {
   position: absolute;
   font-size: 40px;
-  color: #8d4bb5;
+  color: olive ;
   opacity: 0.6;
 }
 

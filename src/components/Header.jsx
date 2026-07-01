@@ -65,15 +65,21 @@ const Header = () => {
                   </li>
 
                   <li>
+                    <Link to="/kidzeeadvantage">
                     Kidzee Advantage
+                    </Link>
                   </li>
 
                   <li>
+                    <Link to="/visionmission">
                     Vision & Mission
+                    </Link>
                   </li>
 
                   <li>
+                    <Link to="/awards">
                     Awards and Recognition
+                    </Link>
                   </li>
 
                 </ul>
@@ -169,15 +175,31 @@ const Header = () => {
               </li>
 
               <li>
-                Kidzee Advantage
+                <Link
+                  to="/kidzeeadvantage"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Kidzee Advantage
+                </Link>
+                
               </li>
 
               <li>
+                <Link
+                  to="/visionmission"
+                  onClick={() => setMenuOpen(false)}
+                >
                 Vision & Mission
+                </Link>
               </li>
 
               <li>
+                <Link
+                  to="/awards"
+                  onClick={() => setMenuOpen(false)}
+                >
                 Awards and Recognition
+                </Link>
               </li>
 
             </ul>

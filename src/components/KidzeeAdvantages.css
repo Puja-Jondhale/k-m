@@ -1,0 +1,127 @@
+.kidzee-advantage-section {
+  position: relative;
+  width: 100%;
+  background: #ece3f7;
+  padding: 70px 0 90px;
+  overflow: hidden;
+}
+
+.advantage-container {
+  width: 82%;
+  margin: auto;
+}
+
+.advantage-title {
+  max-width: 980px;
+  font-size: 40px;
+  line-height: 1.18;
+  color:olive ;
+  font-weight: 700;
+  margin-bottom: 45px;
+  font-family: "Baloo 2", cursive;
+}
+
+.advantage-subtitle {
+  font-size: 30px;
+  color: #111;
+  font-weight: 700;
+  margin-bottom: 45px;
+  line-height: 1.4;
+  font-family: "Baloo 2", cursive;
+}
+
+.advantage-heading {
+  font-size: 20px;
+  color: #111;
+  font-weight: 700;
+  margin-bottom: 20px;
+  font-family: "Baloo 2", cursive;
+}
+
+.advantage-list {
+  padding-left: 28px;
+}
+
+.advantage-list li {
+  font-size: 18px;
+  color: #111;
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-family: "Baloo 2", cursive;
+}
+
+.advantage-icon {
+  position: absolute;
+}
+
+.bag-icon {
+  width: 85px;
+  left: 65px;
+  bottom: 170px;
+}
+
+.candy-icon {
+  width: 80px;
+  right: 85px;
+  top: 125px;
+}
+
+@media (max-width: 1200px) {
+  .advantage-title {
+    font-size: 46px;
+  }
+
+  .advantage-subtitle {
+    font-size: 26px;
+  }
+
+  .advantage-heading {
+    font-size: 24px;
+  }
+
+  .advantage-list li {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kidzee-advantage-section {
+    padding: 50px 20px;
+  }
+
+  .advantage-container {
+    width: 100%;
+  }
+
+  .advantage-title {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 30px;
+  }
+
+  .advantage-subtitle {
+    font-size: 24px;
+    margin-bottom: 25px;
+  }
+
+  .advantage-heading {
+    font-size: 22px;
+  }
+
+  .advantage-list li {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .bag-icon {
+    width: 55px;
+    left: 15px;
+    bottom: 80px;
+  }
+
+  .candy-icon {
+    width: 50px;
+    right: 15px;
+    top: 70px;
+  }
+}

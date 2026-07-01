@@ -12,7 +12,7 @@
 .programmes-title {
   text-align: center;
   font-size: 50px;
-  color: #1a7127;
+  color: olive ;
   font-weight: 700;
   margin-bottom: 60px;
   font-family: "Baloo 2", cursive;
@@ -57,7 +57,7 @@
   left: 50%;
   transform: translateX(-50%);
 
-  background: #6f2894;
+  background: olive ;
   border-radius: 50%;
 
   display: flex;
@@ -90,7 +90,7 @@
 .card-body a {
   display: block;
   text-align: center;
-  color: #7d2db0;
+  color: olive ;
   text-decoration: none;
   font-weight: 600;
   margin: 20px 0;

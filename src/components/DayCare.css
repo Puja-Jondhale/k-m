@@ -10,8 +10,8 @@
 
   background: linear-gradient(
     180deg,
-    #1a7127 0%,
-    #1a7127 100%
+    olive  0%,
+    olive  100%
   );
 
   border-top-left-radius: 220px;
@@ -74,7 +74,7 @@
 
 .know-more-btn {
   background: #ffd400;
-  color: #6f2894;
+  color: olive ;
 
   border: none;
   padding: 15px 40px;

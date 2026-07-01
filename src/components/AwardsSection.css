@@ -1,9 +1,9 @@
 .awards-section {
   background: linear-gradient(
     135deg,
-    #1a7127 0%,
-    #1a7127 50%,
-    #1a7127 100%
+    olive  0%,
+    olive  50%,
+    olive  100%
   );
   padding: 80px 20px;
   position: relative;
@@ -46,7 +46,7 @@
   font-size: 28px;
   margin-bottom: 30px;
   font-weight: 600;
-  color: #e1bee7;
+  color: olive ;
 }
 
 .year-tabs {
@@ -73,7 +73,7 @@
 
 .year-tabs .active {
   background: #ffeb00;
-  color: #4a0e72;
+  color: olive ;
   border-color: #ffeb00;
   box-shadow: 0 5px 15px rgba(255, 235, 0, 0.4);
 }

@@ -15,7 +15,7 @@
 .why-title {
   font-size: 58px;
   font-weight: 700;
-  color:#1a7127;
+  color:olive ;
   margin-bottom: 20px;
   font-family: "Baloo 2", cursive;
 }
@@ -47,7 +47,7 @@
   top: 115px;
   left: 140px;
   right: 140px;
-  border-top: 3px dashed #a35bc8;
+  border-top: 3px dashed olive ;
   z-index: 0;
 }
 

@@ -1,37 +1,40 @@
-/* ===== CSS RESET ===== */
+/* ===========================
+   GLOBAL RESET
+=========================== */
 
 *,
 *::before,
-*::after{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html,
 body,
-#root{
-    width:100%;
-    min-height:100%;
+#root {
+    width: 100%;
+    min-height: 100%;
 }
 
-body{
-    margin:0;
-    padding:0;
-    overflow-x:hidden;
-    font-family:"Poppins",sans-serif;
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    /* Prevent horizontal scrollbar */
+    font-family: "Poppins", sans-serif;
 }
 
-img{
-    display:block;
-    max-width:100%;
+img {
+    display: block;
+    max-width: 100%;
 }
 
-a{
-    text-decoration:none;
-    color:inherit;
+a {
+    text-decoration: none;
+    color: inherit;
 }
 
-ul{
-    list-style:none;
+ul {
+    list-style: none;
 }

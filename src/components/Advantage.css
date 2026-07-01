@@ -14,7 +14,7 @@
 }
 
 .section-title h2 {
-  color: #1a7127;
+  color: olive ;
   font-size: 60px;
   font-weight: 800;
   margin-bottom: 15px;
@@ -23,7 +23,7 @@
 .title-divider {
   width: 140px;
   height: 2px;
-  background: #a782c6;
+  background: olive ;
   margin: auto;
   position: relative;
 }
@@ -34,7 +34,7 @@
   left: 50%;
   top: -18px;
   transform: translateX(-50%);
-  color: #8d56b5;
+  color: olive ;
   font-size: 24px;
   background: #f1ecfa;
   padding: 0 10px;
@@ -62,7 +62,7 @@
   height: 54px;
   min-width: 54px;
   border-radius: 50%;
-  background: #6d3298;
+  background: olive ;
   display: flex;
   align-items: center;
   justify-content: center;

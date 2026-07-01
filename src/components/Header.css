@@ -1,24 +1,22 @@
-.header{
-    width:100%;
-    background:#1a7127;
-    position:relative;
-    z-index:999;
-}
-
 .header {
-    width: 100%;
-    background: #1a7127;
+  width: 100%;
+  background: olive;
+  position: relative;
+  z-index: 999;
 }
 
-.header-container{
-    width:100%;
-    max-width:1400px;
-    margin:0 auto;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    height:95px;
-    padding:0 40px;
+.header-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  height: 95px;
+
+  padding: 0 40px;
 }
 
 .header::before {
@@ -46,7 +44,7 @@
 
 .menu-box {
   margin-top: 25px;
-  background: #1a7127;
+  background: olive;
 
   border-top: 3px solid #ffd500;
   border-left: 1px solid #ffd500;
@@ -149,7 +147,7 @@
   font-size: 14px;
   font-weight: 500;
 
-  border-bottom: 1px solid rgba(255,255,255,0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 
   box-sizing: border-box;
 }
@@ -159,7 +157,7 @@
 }
 
 .dropdown-menu li:hover {
-  background: rgba(255,255,255,0.08);
+  background: rgba(255, 255, 255, 0.08);
   color: #ffd500;
 }
 
@@ -231,7 +229,7 @@
     left: 0;
 
     width: 100%;
-    background: #6f2894;
+    background: olive;
 
     max-height: 0;
     overflow: hidden;
@@ -255,7 +253,7 @@
 
     padding: 18px 25px;
 
-    border-bottom: 1px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 
     font-size: 16px;
     font-weight: 500;
@@ -266,7 +264,7 @@
   }
 
   .mobile-menu ul li:hover {
-    background: #7d3ca0;
+    background: olive;
   }
 }
 

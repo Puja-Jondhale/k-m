@@ -13,10 +13,11 @@ import WhyChoose from "./components/WhyChoose";
 import Programmes from "./components/Programmes";
 import DayCare from "./components/DayCare";
 import FAQs from "./components/FAQs";
-
 import Pentemind from "./components/Pentemind";
 import Legacy from "./components/Legacy";
-
+import KidzeeAdvantages from "./components/KidzeeAdvantages";
+import VisionMission from "./components/VisionMission";
+import Awards from "./components/Awards";
 import "./AppMain.css";
 
 function Home() {
@@ -45,6 +46,9 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/legacy" element={<Legacy />} />
         <Route path="/pentemind" element={<Pentemind />} />
+        <Route path="/kidzeeadvantage" element={<KidzeeAdvantages/>}/>
+        <Route path="/visionmission" element={<VisionMission/>}/>
+        <Route path="/awards" element={<Awards/>}/>
       </Routes>
 
       <Footer />
