@@ -11,7 +11,7 @@
   max-width: 1200px;
   margin: 0 auto;
 
-  color: #6f2894;
+  color: #0b3d33; 
   font-size: 16px;
   font-weight: 500;
 
@@ -43,8 +43,8 @@
 
   background: radial-gradient(
     circle at 30% 20%,
-    olive ,
-    olive 
+   #0b3d33 ,
+    #0b3d33
   );
 
   border-radius: 48% 52% 58% 42% /

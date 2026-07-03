@@ -1,0 +1,213 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.TeacherTrainingProgramme-hero{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    background:url("/playgroup-bg.png") no-repeat center;
+    background-size:cover;
+
+    padding:70px 8%;
+    overflow:hidden;
+    position:relative;
+}
+
+/* LEFT */
+
+.TeacherTrainingProgramme-left{
+    width:40%;
+}
+
+.TeacherTrainingProgramme-left h1{
+    font-size:65px;
+    color:#0b3d33; 
+    font-weight:800;
+    margin-bottom:45px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.butterfly{
+    width:70px;
+    margin-bottom:80px;
+}
+
+.breadcrumb{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#777;
+    font-size:17px;
+}
+
+.breadcrumb span{
+    color:#bdbdbd;
+}
+
+/* RIGHT */
+
+.TeacherTrainingProgramme-right{
+    width:60%;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-image{
+    width:95%;
+    max-width:750px;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.TeacherTrainingProgramme-hero{
+    flex-direction:column;
+    text-align:center;
+    padding-top:140px;
+}
+
+.TeacherTrainingProgramme-left{
+    width:100%;
+}
+
+.TeacherTrainingProgramme-right{
+    width:100%;
+    margin-top:50px;
+}
+
+.TeacherTrainingProgramme-left h1{
+    font-size:48px;
+}
+
+.hero-image{
+    width:100%;
+}
+
+.breadcrumb{
+    justify-content:center;
+}
+
+}
+
+.teacher-training{
+    width:100%;
+    background:#ffffff;
+    padding:80px 0;
+    font-family:"Poppins",sans-serif;
+}
+
+.teacher-container{
+    width:88%;
+    max-width:1250px;
+    margin:auto;
+}
+
+.teacher-title{
+    font-size:36px;
+    font-weight:700;
+    color:#1f1f1f;
+    margin-bottom:35px;
+}
+
+.teacher-container p{
+    font-size:18px;
+    color:#555;
+    line-height:1.9;
+    margin-bottom:28px;
+}
+
+.teacher-list{
+    margin-top:25px;
+    margin-left:20px;
+}
+
+.teacher-list li{
+    font-size:17px;
+    color:#555;
+    line-height:2;
+    margin-bottom:10px;
+}
+
+.course-heading{
+    font-size:30px;
+    font-weight:700;
+    margin-top:45px;
+    margin-bottom:25px;
+    color:#222;
+}
+
+.course-list{
+    margin-left:20px;
+    margin-bottom:60px;
+}
+
+.course-list li{
+    font-size:18px;
+    line-height:2;
+    color:#444;
+}
+
+.course-boxes{
+    display:flex;
+    justify-content:space-between;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.course-card{
+    flex:1;
+    min-width:300px;
+    background:#fdf8e8;
+    padding:35px;
+    border-radius:8px;
+}
+
+.course-card h4{
+    font-size:32px;
+    font-weight:700;
+    color:#222;
+    margin-bottom:25px;
+}
+
+.course-card ul{
+    margin-left:18px;
+}
+
+.course-card li{
+    font-size:17px;
+    color:#555;
+    line-height:2;
+    margin-bottom:10px;
+}
+
+@media(max-width:991px){
+
+.course-boxes{
+    flex-direction:column;
+}
+
+.teacher-title{
+    font-size:30px;
+}
+
+.teacher-container p{
+    font-size:16px;
+}
+
+.course-heading{
+    font-size:26px;
+}
+
+.course-card{
+    min-width:100%;
+}
+
+}

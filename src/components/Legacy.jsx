@@ -154,19 +154,6 @@ const Legacy = () => {
       )}
         {activeTab === "advantage" && (
         <section className="kidzee-advantage-section">
-
-          <img
-            src="/bag_img.png"
-            alt=""
-            className="advantage-icon bag-icon"
-          />
-
-          <img
-            src="/chocolate_img.png"
-            alt=""
-            className="advantage-icon candy-icon"
-          />
-
           <div className="advantage-container">
 
             <h2 className="advantage-title">

@@ -17,7 +17,13 @@ import Pentemind from "./components/Pentemind";
 import Legacy from "./components/Legacy";
 import KidzeeAdvantages from "./components/KidzeeAdvantages";
 import VisionMission from "./components/VisionMission";
-import Awards from "./components/Awards";
+import AwardsandRecognition from "./components/AwardsandRecognition";
+import Playgroup from "./components/PlayGroup";
+import Nursery from "./components/Nursery";
+import Kindergarten from "./components/Kindergarten";
+import TeacherTrainingProgramme from "./components/TeacherTrainingProgramme";
+import DayCares from "./components/DayCares";
+import FranchiseOpportunity from "./components/FranchiseOpportunity";
 import "./AppMain.css";
 
 function Home() {
@@ -48,7 +54,13 @@ function App() {
         <Route path="/pentemind" element={<Pentemind />} />
         <Route path="/kidzeeadvantage" element={<KidzeeAdvantages/>}/>
         <Route path="/visionmission" element={<VisionMission/>}/>
-        <Route path="/awards" element={<Awards/>}/>
+        <Route path="/awardsandrecognition" element={<AwardsandRecognition/>}/>
+        <Route path="/playgroup" element={<Playgroup/>}/>
+        <Route path="/nursery" element={<Nursery/>}/>
+        <Route path="/kindergarten" element={<Kindergarten/>}/>
+        <Route path="/teachertrainingprogramme" element={<TeacherTrainingProgramme/>}/>
+        <Route path="/daycares" element={<DayCares/>}/>
+        <Route path="/franchiseopportunity" element={<FranchiseOpportunity/>}/>
       </Routes>
 
       <Footer />

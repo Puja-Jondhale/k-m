@@ -43,27 +43,21 @@ const Pentemind = () => {
       {/* Hero Section */}
 
       <section className="pentemind-hero">
+  <div className="pentemind-hero-overlay">
 
-        <div className="hero-overlay">
+    <div className="pentemind-hero-left">
+      <h1>Péntemind</h1>
+    </div>
 
-          <div className="hero-left">
+    <div className="pentemind-hero-right">
+      <img
+        src="/pantemind.png"
+        alt="Pentemind"
+      />
+    </div>
 
-            <h1>Péntemind</h1>
-
-          </div>
-
-          <div className="hero-right">
-
-            <img
-              src="/pantemind.png"
-              alt="Pentemind"
-            />
-
-          </div>
-
-        </div>
-
-      </section>
+  </div>
+</section>
       <section className="pentemind-minds-section">
       <div className="pentemind-container">
        

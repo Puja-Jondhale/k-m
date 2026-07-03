@@ -12,7 +12,7 @@
 .programmes-title {
   text-align: center;
   font-size: 50px;
-  color: olive ;
+  color:#0b3d33; 
   font-weight: 700;
   margin-bottom: 60px;
   font-family: "Baloo 2", cursive;
@@ -57,7 +57,7 @@
   left: 50%;
   transform: translateX(-50%);
 
-  background: olive ;
+  background:#0b3d33;  
   border-radius: 50%;
 
   display: flex;
@@ -75,7 +75,7 @@
 
 .card-body h3 {
   text-align: center;
-  color: #4d4d4d;
+  color: #0b3d33; 
   font-size: 25px;
   margin-bottom: 18px;
   font-family: "Baloo 2", cursive;
@@ -90,7 +90,7 @@
 .card-body a {
   display: block;
   text-align: center;
-  color: olive ;
+  color: #0b3d33;  
   text-decoration: none;
   font-weight: 600;
   margin: 20px 0;
@@ -112,7 +112,7 @@
 
 .card-footer p {
   font-size: 14px;
-  color: #777;
+  color: #0b3d33; 
   margin-top: 5px;
 }
 

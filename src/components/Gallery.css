@@ -10,7 +10,7 @@
 .gallery-top-shape {
   height: 120px;
   width: 100%;
-  background: olive ;
+  background: #0b3d33;  
   clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);
 }
 
@@ -23,7 +23,7 @@
 
 .gallery-heading h2 {
   font-size: 62px;
-  color:olive ;
+  color:#0b3d33;  
   font-weight: 800;
   margin-bottom: 10px;
 }
@@ -31,7 +31,7 @@
 .gallery-divider {
   width: 180px;
   height: 2px;
-  background:olive ;
+  background:#0b3d33;  
   margin: auto;
   position: relative;
 }
@@ -42,7 +42,7 @@
   left: 50%;
   top: -18px;
   transform: translateX(-50%);
-  color:olive ;
+  color:#0b3d33;  
   font-size: 24px;
   background: #efebf8;
   padding: 0 10px;

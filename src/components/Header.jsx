@@ -77,7 +77,7 @@ const Header = () => {
                   </li>
 
                   <li>
-                    <Link to="/awards">
+                    <Link to="/awardsandrecognition">
                     Awards and Recognition
                     </Link>
                   </li>
@@ -98,15 +98,35 @@ const Header = () => {
 
                 <ul className="dropdown-menu">
 
-                  <li>Playgroup</li>
+                  <li>
+                    <Link to="/playgroup">
+                      Playgroup
+                    </Link>
+                  </li>
 
-                  <li>Nursery</li>
+                  <li>
+                    <Link to="/nursery">
+                    Nursery
+                    </Link>
+                  </li>
 
-                  <li>Kindergarten</li>
+                  <li>
+                    <Link to="/kindergarten">
+                    Kindergarten
+                    </Link>
+                  </li>
 
-                  <li>Teacher Training Programme</li>
+                  <li>
+                    <Link to="/teachertrainingprogramme">
+                      Teacher Training Programme
+                    </Link>
+                  </li>
 
-                  <li>Daycare</li>
+                  <li>
+                    <Link to="/daycares">
+                    Daycare
+                    </Link>
+                  </li>
 
                 </ul>
 
@@ -123,7 +143,9 @@ const Header = () => {
               </li>
 
               <li className="nav-item">
-                Franchise Opportunity
+                <Link to="/franchiseopportunity">
+                 Franchise Opportunity
+                </Link>
               </li>
 
               <li className="nav-item">
@@ -195,7 +217,7 @@ const Header = () => {
 
               <li>
                 <Link
-                  to="/awards"
+                  to="/awardsandrecognition"
                   onClick={() => setMenuOpen(false)}
                 >
                 Awards and Recognition
@@ -218,15 +240,50 @@ const Header = () => {
 
             <ul className="dropdown-menu">
 
-              <li>Playgroup</li>
+              <li>
+                <Link
+                  to="/playgroup"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Playgroup
+                </Link>
+              </li>
 
-              <li>Nursery</li>
+              <li>
+                <Link
+                  to="/nursery"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Nursery
+                  </Link>
+              </li>
 
-              <li>Kindergarten</li>
+              <li>
+                <Link
+                  to="/kindergarten"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Kindergarten
+                </Link>
+              </li>
 
-              <li>Teacher Training Programme</li>
+              <li>
+                <Link
+                  to="/teachertrainingprogramme"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Teacher Training Programme
+                  </Link>
+                </li>
 
-              <li>Daycare</li>
+              <li>
+                <Link
+                  to="/daycares"
+                  onClick={() => setMenuOpen(false)}
+                  >
+                  Daycare
+                </Link>
+              </li>
 
             </ul>
 
@@ -243,7 +300,14 @@ const Header = () => {
 
           <li>Admissions</li>
 
-          <li>Franchise Opportunity</li>
+          <li>
+            <Link
+              to="/franchiseopportunity"
+              onClick={() => setMenuOpen(false)}
+            >
+            Franchise Opportunity
+            </Link>
+            </li>
 
           <li>Locate Us</li>
 

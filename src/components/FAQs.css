@@ -11,7 +11,7 @@
 
 .faq-title {
   text-align: center;
-  color: olive ;
+  color: #0b3d33;  
   font-size: 50px;
   font-weight: 800;
   margin-bottom: 50px;
@@ -22,7 +22,7 @@
 }
 
 .faq-question {
-  background: olive ;
+  background:#0b3d33; 
   color: #ffe900;
 
   padding: 22px 28px;

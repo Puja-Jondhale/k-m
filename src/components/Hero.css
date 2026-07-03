@@ -4,8 +4,8 @@
 
     min-height:850px;
 
-    background: olive ;
-    background-size:cover;
+    background:#0b3d33; 
+     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
 
@@ -53,7 +53,7 @@
 }
 
 .step-card {
-  background: rgba(255,255,255,0.15);
+  background: #0b3d33(255,255,255,0.15);
   backdrop-filter: blur(10px);
 
   border-radius: 15px;
@@ -73,6 +73,15 @@
   line-height: 1.6;
 }
 
+.hero-video{
+    width:100%;
+    max-width:450px;
+    height:650px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+}
+
 .hero-image {
   text-align: center;
 }
@@ -84,7 +93,7 @@
   border-radius: 25px;
 
   box-shadow:
-    0 15px 40px rgba(0,0,0,0.3);
+    0 15px 40px #0b3d33(0,0,0,0.3);
 }
 
 .enquiry-form {
@@ -93,11 +102,11 @@
   border-radius: 20px;
 
   box-shadow:
-    0 15px 40px rgba(0,0,0,0.15);
+    0 15px 40px #0b3d33(0,0,0,0.15);
 }
 
 .enquiry-form h2 {
-  color:olive ;
+  color:#0b3d33;  
   text-align: center;
   margin-bottom: 25px;
   font-size: 32px;
@@ -128,7 +137,7 @@
   border: none;
   border-radius: 10px;
 
-  background:olive ;
+  background:#0b3d33; 
   color: white;
 
   font-size: 18px;
@@ -138,7 +147,7 @@
 }
 
 .enquiry-form button:hover {
-  background: #53257a;
+  background: #0b3d33; 
 }
 
 /* =========================
